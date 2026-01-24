@@ -63,36 +63,6 @@ news
 
       return c.json({ message: "Article created", article: data }, 201);
     },
-  )
-  .delete("/:id", authMiddleware, async (c) => {
-    const payload = c.get("jwtPayload");
-    const userId = payload.sub;
-    const articleId = c.req.param("id");
-
-    const { data: article, error: fetchError } = await supabase
-      .from("articles")
-      .select("submitted_by")
-      .eq("id", articleId)
-      .single();
-
-    if (fetchError) {
-      return c.json({ error: "Article not found" }, 404);
-    }
-
-    if (article.submitted_by !== userId) {
-      return c.json({ error: "Unauthorized to delete this article" }, 403);
-    }
-
-    const { error } = await supabase
-      .from("articles")
-      .delete()
-      .eq("id", articleId);
-
-    if (error) {
-      return c.json({ error: error.message }, 500);
-    }
-
-    return c.json({ message: "Article deleted" });
-  });
+  );
 
 export default news;

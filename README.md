@@ -4,22 +4,23 @@ A backend REST API for a News Platform built using Hono and Supabase (as vanilla
 
 ## Links
 
-[Project Report](https://docs.google.com/document/d/1meiKYlq0rfJpXiD7TLWfFFWO5k2bRXQhoYbQhFSsuSA/edit?usp=sharing)
-[Project Report](https://docs.google.com/document/d/1meiKYlq0rfJpXiD7TLWfFFWO5k2bRXQhoYbQhFSsuSA/edit?usp=sharing)
-[Project Report](https://docs.google.com/document/d/1meiKYlq0rfJpXiD7TLWfFFWO5k2bRXQhoYbQhFSsuSA/edit?usp=sharing)
+- [Deployment]()
+- [GitHub repo](https://github.com/SanderTorg/development-platforms-ca-santorg)
+- [Project Report](https://docs.google.com/document/d/1meiKYlq0rfJpXiD7TLWfFFWO5k2bRXQhoYbQhFSsuSA/edit?usp=sharing)
+- [Github Profile](https://github.com/SanderTorg)
 
 ## Features
 
 - **User Authentication**: Secure registration and login using JWT and bcrypt.
-- **News Management**: Create, read (paginated), and delete news articles.
-- **Access Control**: Public access for reading news; protected routes for creating/deleting content.
+- **News Management**: Create and read (paginated) news articles.
+- **Access Control**: Public access for reading news; protected routes for creating content.
 - **Data Validation**: Strict schema validation using Zod.
 - **Relational Database**: PostgreSQL (via Supabase) with Foreign Key integrity.
 
 ## Tech Stack
 
 - **Server Framework**: Hono
-- **Database**: Supabase (Vanilla PostgreSQL)
+- **Database**: Supabase (PostgreSQL and disabled RLS policies)
 - **Language**: TypeScript
 - **Validation**: Zod
 - **Testing**: Vitest
