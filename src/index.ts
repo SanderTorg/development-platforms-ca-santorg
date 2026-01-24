@@ -1,12 +1,14 @@
 import { serve } from "@hono/node-server";
-import { app } from "./app.js";
+import { app, BASE_URL } from "./app.js";
 
 serve(
   {
     fetch: app.fetch,
-    port: 3000,
+    port: 3400,
   },
   (info) => {
-    console.log(`Server is running on http://localhost:${info.port}`);
+    console.log(
+      `Server is running on http://localhost:${info.port}/${BASE_URL}`,
+    );
   },
 );
