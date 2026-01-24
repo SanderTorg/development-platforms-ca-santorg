@@ -1,5 +1,6 @@
 import { serve } from "@hono/node-server";
-import { app, BASE_URL } from "./app.js";
+import { app } from "./app.js";
+import { BASE_URL } from "./utils/constants.js";
 
 serve(
   {
@@ -8,7 +9,7 @@ serve(
   },
   (info) => {
     console.log(
-      `Server is running on http://localhost:${info.port}/${BASE_URL}`,
+      `Server is running on http://localhost:${info.port}${BASE_URL}`,
     );
   },
 );

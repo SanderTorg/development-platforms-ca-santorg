@@ -25,6 +25,27 @@ A backend REST API for a News Platform built using Hono and Supabase (as vanilla
 - **Validation**: Zod
 - **Testing**: Vitest
 
+## Validation
+
+- **Zod**: Used for strict schema validation.
+
+## API Documentation
+
+The API is deployed and accessible at the following base URL:
+
+**Deployed Base URL**: `https://development-platforms-ca-santorg-backend.onrender.com/api/v1`
+
+**Local Base URL**: `http://localhost:3400/api/v1`
+
+> **Note**: The API is prefixed with `/api/v1`. Accessing the root `/` will result in a 404. Please refer to `/api/v1/news` or `/api/v1/auth` endpoints.
+
+### Endpoints
+
+- **GET** `/api/v1/news`: Get all news articles (Public)
+- **POST** `/api/v1/news`: Create a news article (Authenticated)
+- **POST** `/api/v1/auth/register`: Register a new user
+- **POST** `/api/v1/auth/login`: Login user
+
 ## Getting Started
 
 ### Prerequisites

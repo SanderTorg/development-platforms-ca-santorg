@@ -1,11 +1,7 @@
 import { Hono } from "hono";
-import dotenv from "dotenv";
 import news from "./modules/news/news.route.js";
 import auth from "./modules/auth/auth.route.js";
-
-dotenv.config();
-
-export const BASE_URL = process.env.API_VERSION_URL || "/api/v1";
+import { BASE_URL } from "./utils/constants.js";
 
 const app = new Hono().basePath(BASE_URL);
 
