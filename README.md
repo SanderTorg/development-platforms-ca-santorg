@@ -4,7 +4,7 @@ A backend REST API for a News Platform built using Hono and Supabase (as vanilla
 
 ## Links
 
-- [Deployment]()
+- [Deployment](https://development-platforms-ca-santorg-backend.onrender.com/api/v1)
 - [GitHub repo](https://github.com/SanderTorg/development-platforms-ca-santorg)
 - [Project Report](https://docs.google.com/document/d/1meiKYlq0rfJpXiD7TLWfFFWO5k2bRXQhoYbQhFSsuSA/edit?usp=sharing)
 - [Github Profile](https://github.com/SanderTorg)
@@ -71,6 +71,7 @@ The API is deployed and accessible at the following base URL:
 
 3. Set up Environment Variables:
    Create a `.env` file in the root and add:
+
    ```
    SUPABASE_URL=your_url
    SUPABASE_KEY=your_key
